@@ -147,7 +147,7 @@ stock-market-prediction/
 ## Quick Start
 
 ### Option 1 — Live GitHub Pages Demo
-Visit: **[rajneeshbabu.github.io/stock-market-prediction](https://rajneeshbabu.github.io/stock-market-prediction)**
+Visit: **[LuckyGurjar0001.github.io/stock-market-prediction](https://rajneeshbabu.github.io/stock-market-prediction)**
 
 ### Option 2 — Run Streamlit App (real-time data)
 
