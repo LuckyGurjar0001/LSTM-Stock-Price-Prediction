@@ -153,7 +153,7 @@ Visit: **[LuckyGurjar0001.github.io/LSTM-Stock-Price-Prediction](https://LuckyGu
 
 ```bash
 # 1. Clone the repo
-git clone https://github.com/rajneeshbabu/stock-market-prediction.git
+git clone https://github.com/LuckyGurjar0001/LSTM-Stock-Price-Prediction.git
 cd stock-market-prediction
 
 # 2. Create virtual environment
