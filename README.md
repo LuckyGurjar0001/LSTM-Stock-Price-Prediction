@@ -144,12 +144,8 @@ stock-market-prediction/
 
 ---
 
-## Quick Start
 
-### Option 1 — Live GitHub Pages Demo
-Visit: **[LuckyGurjar0001.github.io/LSTM-Stock-Price-Prediction](https://LuckyGurjar0001.github.io/LSTM-Stock-Price-Prediction/)**
-
-### Option 2 — Run Streamlit App (real-time data)
+### Option 1 — Run Streamlit App (real-time data)
 
 ```bash
 # 1. Clone the repo
@@ -171,7 +167,7 @@ streamlit run app.py
 # → live technical analysis + LSTM predictions + 30-day forecast
 ```
 
-### Option 3 — Run / Retrain the Notebook
+### Option 2 — Run / Retrain the Notebook
 
 **On Kaggle (recommended — free GPU):**
 1. Go to [kaggle.com](https://kaggle.com) → New Notebook
